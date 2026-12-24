@@ -1,0 +1,128 @@
+[
+  {
+    "id": "han-latin-and-digit",
+    "format": "txt",
+    "input": "使用 AI 生成 PPT，共 12 页。",
+    "expected": "使用AI生成PPT，共12页。"
+  },
+  {
+    "id": "latin-digit-compact",
+    "format": "txt",
+    "input": "v 2 版本调用 API 3 次。",
+    "expected": "v2版本调用API3次。"
+  },
+  {
+    "id": "digit-latin-compact",
+    "format": "txt",
+    "input": "发布第 1 a 版。",
+    "expected": "发布第1a版。"
+  },
+  {
+    "id": "unicode-padding",
+    "format": "txt",
+    "input": "请使用\u00a0AI\u2009处理第\u00a03\u3000章，读完再用\u3000PPT\u00a0讲解。",
+    "expected": "请使用AI处理第3章，读完再用PPT讲解。"
+  },
+  {
+    "id": "product-name-and-english-word-boundary",
+    "format": "txt",
+    "input": "使用 Power Query 和 Office 365。",
+    "expected": "使用Power Query和Office365。"
+  },
+  {
+    "id": "numeric-grouping-and-units",
+    "format": "txt",
+    "input": "重量为 10\u202f000 kg。",
+    "expected": "重量为10\u202f000kg。"
+  },
+  {
+    "id": "chinese-quotes",
+    "format": "txt",
+    "input": "他说：\"完成了\"。",
+    "expected": "他说：“完成了”。"
+  },
+  {
+    "id": "quote-english-label-in-chinese",
+    "format": "txt",
+    "input": "请选择 \" Save As \" 功能。",
+    "expected": "请选择“Save As”功能。"
+  },
+  {
+    "id": "english-punctuation-inside-chinese-quote",
+    "format": "txt",
+    "input": "他说：\"She called it 'ready'.\"",
+    "expected": "他说：“She called it 'ready'.”"
+  },
+  {
+    "id": "english-only",
+    "format": "txt",
+    "input": "She said, \"Save As\" in Office 365 and saved a 5 MB file.",
+    "expected": "She said, \"Save As\" in Office 365 and saved a 5 MB file."
+  },
+  {
+    "id": "already-normalized",
+    "format": "txt",
+    "input": "请选择“Save As”功能，共12页。",
+    "expected": "请选择“Save As”功能，共12页。"
+  },
+  {
+    "id": "unmatched-quote",
+    "format": "txt",
+    "input": "这是一段未闭合的\"引文。",
+    "expected": "这是一段未闭合的\"引文。"
+  },
+  {
+    "id": "inch-notation",
+    "format": "txt",
+    "input": "屏幕尺寸为 12\"。",
+    "expected": "屏幕尺寸为12\"。"
+  },
+  {
+    "id": "tabular-structure",
+    "format": "txt",
+    "input": "总计\t12 页\r\n作者\t张三",
+    "expected": "总计\t12页\r\n作者\t张三"
+  },
+  {
+    "id": "inline-code",
+    "format": "md",
+    "input": "运行 `echo \"Hello World\"` 查看结果。",
+    "expected": "运行`echo \"Hello World\"`查看结果。"
+  },
+  {
+    "id": "fenced-code",
+    "format": "md",
+    "input": "使用 AI 完成。\n\n```text\n他说：\"保留 AI\"\n```\n",
+    "expected": "使用AI完成。\n\n```text\n他说：\"保留 AI\"\n```\n"
+  },
+  {
+    "id": "link-label-and-target",
+    "format": "md",
+    "input": "查看[API 文档](https://example.com/api?q=a%20b)了解详情。",
+    "expected": "查看[API文档](https://example.com/api?q=a%20b)了解详情。"
+  },
+  {
+    "id": "emphasis-syntax",
+    "format": "md",
+    "input": "使用 _AI_ 完成。",
+    "expected": "使用 _AI_ 完成。"
+  },
+  {
+    "id": "markdown-encoded-space",
+    "format": "md",
+    "input": "使用 Office&#x20;365，文件为 5&#32;MB。",
+    "expected": "使用Office365，文件为5MB。"
+  },
+  {
+    "id": "markdown-encoded-space-in-code",
+    "format": "md",
+    "input": "模板中保留`Office&#x20;365`这个字符串。",
+    "expected": "模板中保留`Office&#x20;365`这个字符串。"
+  },
+  {
+    "id": "hard-line-break",
+    "format": "md",
+    "input": "支持 AI。  \n共 12 页。\n",
+    "expected": "支持AI。  \n共12页。\n"
+  }
+]
